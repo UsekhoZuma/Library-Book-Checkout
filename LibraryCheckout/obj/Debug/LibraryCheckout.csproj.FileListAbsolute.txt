@@ -1,0 +1,7 @@
+T:\LibraryCheckout\LibraryCheckout\bin\Debug\LibraryCheckout.exe.config
+T:\LibraryCheckout\LibraryCheckout\bin\Debug\LibraryCheckout.exe
+T:\LibraryCheckout\LibraryCheckout\bin\Debug\LibraryCheckout.pdb
+T:\LibraryCheckout\LibraryCheckout\obj\Debug\LibraryCheckout.csprojAssemblyReference.cache
+T:\LibraryCheckout\LibraryCheckout\obj\Debug\LibraryCheckout.csproj.CoreCompileInputs.cache
+T:\LibraryCheckout\LibraryCheckout\obj\Debug\LibraryCheckout.exe
+T:\LibraryCheckout\LibraryCheckout\obj\Debug\LibraryCheckout.pdb
